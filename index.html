@@ -3,23 +3,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>team01</title>
+  <title>team01 팀 소개</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <h1>team01</h1>
+    <p>함께 배우고, 함께 만드는 팀</p>
   </header>
 
   <main>
-    <h2>시작하기</h2>
-    <p>HTML, CSS, JavaScript로 만드는 기본 시작 페이지입니다.</p>
-    <button type="button" id="greet-button">눌러 보세요</button>
-    <p id="message" aria-live="polite"></p>
+    <section aria-labelledby="about-title">
+      <h2 id  ="about-title">팀 소개</h2>
+      <p>team01은 HTML, CSS, JavaScript와 Git을 익히며 웹 페이지를 만드는 팀입니다.</p>
+      <p>작게 만들고 자주 공유하면서 함께 성장하는 것이 목표입니다.</p>
+    </section>
+
+    <section aria-labelledby="members-title">
+      <h2 id="members-title">팀원</h2>
+      <ul class="members">
+        <li class="card">
+          <span class="avatar" aria-hidden="true">A</span>
+          <h3>팀원 A</h3>
+          <p class="role">팀장 · 기획</p>
+          <p>일정을 관리하고 방향을 정합니다.</p>
+        </li>
+        <li class="card">
+          <span class="avatar" aria-hidden="true">B</span>
+          <h3>팀원 B</h3>
+          <p class="role">디자인</p>
+          <p>화면 구성과 스타일을 담당합니다.</p>
+        </li>
+        <li class="card">
+          <span class="avatar" aria-hidden="true">C</span>
+          <h3>팀원 C</h3>
+          <p class="role">프론트엔드 개발</p>
+          <p>HTML, CSS, JavaScript로 화면을 구현합니다.</p>
+        </li>
+        <li class="card">
+          <span class="avatar" aria-hidden="true">D</span>
+          <h3>팀원 D</h3>
+          <p class="role">Git 관리 · 테스트</p>
+          <p>저장소를 관리하고 동작을 확인합니다.</p>
+        </li>
+      </ul>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; team01</p>
+    <p>&copy; <span id="year"></span> team01</p>
   </footer>
 
   <script src="script.js"></script>
